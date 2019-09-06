@@ -53,7 +53,7 @@ Package distributed under MIT license.
 
 If you use ``ownCloud4R``, i would be very grateful if you can add a citation in your published work. By citing ``ownCloud4R``, beyond acknowledging the work, you contribute to make it more visible and contribute to its growing and sustainability.
 
-You can get the preferred citation by using the ``ownCloud4R`` Document Object Identifier (DOI): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3401579.svg)](https://doi.org/10.5281/zenodo.3401579)
+You can get the preferred citation by using the ``ownCloud4R`` Document Object Identifier (DOI): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3401578.svg)](https://doi.org/10.5281/zenodo.3401578)
 
 
 <a name="user_guide"/>
