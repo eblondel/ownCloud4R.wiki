@@ -1,4 +1,4 @@
-# ownCloud4R - R Interface to 'ownCloud
+# ownCloud4R - R Interface to 'ownCloud'
 
 ``ownCloud4R`` intends to provide an interface in R to the [ownCloud](https://owncloud.org/) storage platform.
 
