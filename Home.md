@@ -123,20 +123,43 @@ owncloud$getCapabilities()
 
 #### 4.4.1 List collections/files
 
-TODO
+By default, the ``listFiles``` method will list the collections/files located at the root of your cloud. 
+
+```R
+owncloud$listFiles()
+```
+
+To interrogate subfolders, use the ``relpath`` argument:
+
+```R
+owncloud$listFiles(relPath = "<subfolder>/<subsubfolder>")
+```
 
 <a name="ownCloudManager-webdav-makecollection"/>
 
 #### 4.4.1 Make a collection
 
-TODO
+To create a collection, use the ``makeCollection`` method. If you need to create a collection within a folder, specify the ``relPath`` argument, or ignore it to create a collection at root.
+
+```R
+owncloud$makeCollection("newfolder0", relPath = "<subfolder>/<subsubfolder>")
+```
+
+It is also possible to create nested collections (folders) in one shot. To do so, just specify the collections names as string separating each collection name by '/'. The following example creates 3 nested collections at root:
+
+```R
+owncloud$makeCollection("newfolder0/newfolder1/newfolder2")
+```
 
 <a name="ownCloudManager-webdav-uploadfile"/>
 
 #### 4.4.1 Upload a file
 
-TODO
+To upload a file, use the ``uploadFile`` method.  If you need to upload a file within a folder, specify the ``relPath`` argument, or ignore it to upload a file at root. The following example upload shows how to upload file into the above nested collections:
 
+```R
+owncloud$uploadFile("<myfile>", relPath = newfolder0/newfolder1/newfolder2")
+```
 
 <a name="package_issues"/>
 
